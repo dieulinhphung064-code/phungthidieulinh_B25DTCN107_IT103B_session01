@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let BookName = prompt("Tên sách là :");
+        let numericalOrder = Number(prompt("Số thứ tự sách là : "));
+        
+
+
+        let exactalyBookName = BookName.trim().toUpperCase();
+        let BookCode = "LIB-"+exactalyBookName+"-"+numericalOrder;
+
+
+        console.log("Tên sách gốc :", BookName);
+        console.log("Mã sách sau chuẩn hóa :", BookCode);
+
+
+    </script>
+</body>
+</html>
